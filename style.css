@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #ffa502;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.age-calculator {
+    overflow: hidden;
+  width: 500px;
+}
+
+.part1 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #080808;
+  padding: 30px 25px;
+  column-gap: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.part1 input,
+button {
+  font-size: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+}
+.part1 input {
+  width: 70%;
+}
+.part1 input:focus {
+  outline: none;
+}
+.part1 button {
+  cursor: pointer;
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+.part2 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.part2 div {
+  width: 120px;
+  height: 120px;
+  background-color: #080808;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin-top: 40px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.part2 h6 {
+  font-size: 15px;
+  position: absolute;
+  bottom: 15px;
+  font-weight: 500;
+  color: rgb(204, 202, 202);
+}
+
+@media (max-width: 550px) {
+  .part1 {
+    width: 90%;
+    margin: auto;
+  }
+  .part2 {
+    flex-direction: column;
+    width: 100%;
+  }
+  .part2 div {
+    width: 90%;
+    margin-top: 20px;
+    position: unset;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  }
+  .part2 div h6{
+    position: unset;
+    font-size: 25px;
+  }
+}
+@media (max-width: 450px) {
+     .part1 input, button{
+        padding: 10px;
+     }
+}
+@media (max-width: 410px) {
+     .part1 input, button{
+   font-size: 16px;
+    }
+    .part2 p, h6 {
+        font-size: 30px;
+        font-weight: 800;
+    }
+}
